@@ -1,0 +1,30 @@
+# Copy this file to config.local.yaml only after you have reviewed the source and data terms.
+account:
+  capital: 100000.00
+  cash: 40000.00
+  max_total_position: 0.60
+market:
+  source: tushare
+  cache_enabled: true
+  cache_max_age_hours: 24
+  tushare:
+    # Leave blank for the official TuShare client. Set only an endpoint you are entitled to use.
+    http_url: ""
+    token_env: TUSHARE_TOKEN
+    rate_limit_sec: 0.6
+    lookback_days: 14
+  proxy:
+    mode: auto
+    http_url_env: AKSHARE_HTTP_PROXY
+    https_url_env: AKSHARE_HTTPS_PROXY
+    candidates: []
+    try_noproxy: true
+execution:
+  mode: simulated
+  broker_enabled: false
+  default_order_size: 0.05
+  lot_size: 100
+workspace:
+  mode: local_rules
+quant:
+  alpha_threshold: 0.60

@@ -1,0 +1,19 @@
+# Safe, offline default configuration. It uses only the example prices below.
+account:
+  capital: 100000.00
+  cash: 56000.00
+  max_total_position: 0.60
+market:
+  source: sample
+  sample_file: examples/sample_prices.yaml
+  cache_enabled: true
+  cache_max_age_hours: 24
+execution:
+  mode: simulated
+  broker_enabled: false
+  default_order_size: 0.05
+  lot_size: 100
+workspace:
+  mode: local_rules
+quant:
+  alpha_threshold: 0.60

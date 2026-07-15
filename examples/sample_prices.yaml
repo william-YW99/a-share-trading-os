@@ -1,0 +1,5 @@
+# Fixed offline prices for the first-run demo. They are deliberately not live data.
+as_of: "2026-01-02"
+prices:
+  "600000": 10.00
+  "000001": 12.00

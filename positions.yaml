@@ -1,0 +1,12 @@
+# Demonstration positions only. They are not recommendations or real holdings.
+positions:
+  - code: "600000"
+    name: "示例股票A"
+    shares: 2000
+    cost: 9.50
+    thesis: "offline sample only"
+  - code: "000001"
+    name: "示例股票B"
+    shares: 2000
+    cost: 12.50
+    thesis: "offline sample only"

@@ -1,0 +1,12 @@
+.git
+.github
+.venv
+__pycache__
+*.pyc
+cache
+journal
+output
+logs
+.secrets
+config.local.yaml
+positions.local.yaml

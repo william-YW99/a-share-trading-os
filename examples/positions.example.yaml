@@ -1,0 +1,13 @@
+# Copy this file to positions.local.yaml and replace every field with your own research input.
+# Do not commit positions.local.yaml.
+positions:
+  - code: "600000"
+    name: "示例股票A"
+    shares: 2000
+    cost: 9.50
+    thesis: "Replace with a falsifiable investment thesis."
+  - code: "000001"
+    name: "示例股票B"
+    shares: 2000
+    cost: 12.50
+    thesis: "Replace with a falsifiable investment thesis."
